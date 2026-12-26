@@ -1,0 +1,64 @@
+
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{8B4E3C2A-1111-4A4A-9B01-000000000001}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "tests", "tests", "{8B4E3C2A-2222-4A4A-9B01-000000000002}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BankingFundTransfer.Domain", "src\BankingFundTransfer.Domain\BankingFundTransfer.Domain.csproj", "{11111111-AAAA-4AAA-8AAA-000000000001}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BankingFundTransfer.Application", "src\BankingFundTransfer.Application\BankingFundTransfer.Application.csproj", "{11111111-AAAA-4AAA-8AAA-000000000002}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BankingFundTransfer.Infrastructure", "src\BankingFundTransfer.Infrastructure\BankingFundTransfer.Infrastructure.csproj", "{11111111-AAAA-4AAA-8AAA-000000000003}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BankingFundTransfer.API", "src\BankingFundTransfer.API\BankingFundTransfer.API.csproj", "{11111111-AAAA-4AAA-8AAA-000000000004}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BankingFundTransfer.UnitTests", "tests\BankingFundTransfer.UnitTests\BankingFundTransfer.UnitTests.csproj", "{22222222-BBBB-4BBB-8BBB-000000000001}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BankingFundTransfer.IntegrationTests", "tests\BankingFundTransfer.IntegrationTests\BankingFundTransfer.IntegrationTests.csproj", "{22222222-BBBB-4BBB-8BBB-000000000002}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{11111111-AAAA-4AAA-8AAA-000000000001}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{11111111-AAAA-4AAA-8AAA-000000000001}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{11111111-AAAA-4AAA-8AAA-000000000001}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{11111111-AAAA-4AAA-8AAA-000000000001}.Release|Any CPU.Build.0 = Release|Any CPU
+		{11111111-AAAA-4AAA-8AAA-000000000002}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{11111111-AAAA-4AAA-8AAA-000000000002}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{11111111-AAAA-4AAA-8AAA-000000000002}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{11111111-AAAA-4AAA-8AAA-000000000002}.Release|Any CPU.Build.0 = Release|Any CPU
+		{11111111-AAAA-4AAA-8AAA-000000000003}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{11111111-AAAA-4AAA-8AAA-000000000003}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{11111111-AAAA-4AAA-8AAA-000000000003}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{11111111-AAAA-4AAA-8AAA-000000000003}.Release|Any CPU.Build.0 = Release|Any CPU
+		{11111111-AAAA-4AAA-8AAA-000000000004}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{11111111-AAAA-4AAA-8AAA-000000000004}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{11111111-AAAA-4AAA-8AAA-000000000004}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{11111111-AAAA-4AAA-8AAA-000000000004}.Release|Any CPU.Build.0 = Release|Any CPU
+		{22222222-BBBB-4BBB-8BBB-000000000001}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{22222222-BBBB-4BBB-8BBB-000000000001}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{22222222-BBBB-4BBB-8BBB-000000000001}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{22222222-BBBB-4BBB-8BBB-000000000001}.Release|Any CPU.Build.0 = Release|Any CPU
+		{22222222-BBBB-4BBB-8BBB-000000000002}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{22222222-BBBB-4BBB-8BBB-000000000002}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{22222222-BBBB-4BBB-8BBB-000000000002}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{22222222-BBBB-4BBB-8BBB-000000000002}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{11111111-AAAA-4AAA-8AAA-000000000001} = {8B4E3C2A-1111-4A4A-9B01-000000000001}
+		{11111111-AAAA-4AAA-8AAA-000000000002} = {8B4E3C2A-1111-4A4A-9B01-000000000001}
+		{11111111-AAAA-4AAA-8AAA-000000000003} = {8B4E3C2A-1111-4A4A-9B01-000000000001}
+		{11111111-AAAA-4AAA-8AAA-000000000004} = {8B4E3C2A-1111-4A4A-9B01-000000000001}
+		{22222222-BBBB-4BBB-8BBB-000000000001} = {8B4E3C2A-2222-4A4A-9B01-000000000002}
+		{22222222-BBBB-4BBB-8BBB-000000000002} = {8B4E3C2A-2222-4A4A-9B01-000000000002}
+	EndGlobalSection
+EndGlobal

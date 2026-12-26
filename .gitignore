@@ -1,0 +1,59 @@
+# Build outputs
+bin/
+obj/
+out/
+
+# User-specific & IDE files
+*.user
+*.userosscache
+*.suo
+*.sln.docstates
+.vs/
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+
+# Environment secrets
+.env
+.env.*
+!.env.example
+docker/.env
+secrets.json
+*.pfx
+*.key
+*.pem
+appsettings.Local.json
+appsettings.*.local.json
+
+# Logs
+logs/
+*.log
+
+# Database backups / dumps
+backups/
+*.sql.gz
+*.dump
+*.bak
+
+# Test & coverage results
+TestResults/
+coverage/
+*.trx
+*.coverage
+*.opencover.xml
+
+
+# Database backups / dumps
+*.sql
+
+# SonarQube generated files
+.sonarqube/
+.sonar/
+
+# Graphify cache
+graphify-out/cache/
+
+# Backup bundles
+*.bundle
